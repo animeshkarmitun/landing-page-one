@@ -6,6 +6,13 @@ import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 
+/**
+ * Design Philosophy: Minimalist Brutalism with Kinetic Energy
+ * - Pure black backgrounds with stark white/neon accents
+ * - Kinetic typography and scroll-driven animations
+ * - Raw geometry, no gradients, only solid colors and sharp transitions
+ * - Performance-focused design with computational artifacts as features
+ */
 
 function Router() {
   return (
@@ -18,16 +25,11 @@ function Router() {
   );
 }
 
-// NOTE: About Theme
-// - First choose a default theme according to your design style (dark or light bg), than change color palette in index.css
-//   to keep consistent foreground/background color across components
-// - If you want to make theme switchable, pass `switchable` ThemeProvider and use `useTheme` hook
-
 function App() {
   return (
     <ErrorBoundary>
       <ThemeProvider
-        defaultTheme="light"
+        defaultTheme="dark"
         // switchable
       >
         <TooltipProvider>
